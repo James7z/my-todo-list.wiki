@@ -16,9 +16,9 @@ As a registered and unauthorized user, I want to be able to log in to the websit
 
 Acceptance Criteria
 
-A clearly laid out log-in form with fields for email and password.
-Upon successful completion of the log-in form, the user should be logged in and able to access the site's functionality.
-If the user enters invalid data on the log-in form, the website should inform the user of the validations they failed to pass and repopulate the form with their valid entries (except the password).
+* A clearly laid out log-in form with fields for email and password.
+* Upon successful completion of the log-in form, the user should be logged in and able to access the site's functionality.
+* If the user enters invalid data on the log-in form, the website should inform the user of the validations they failed to pass and repopulate the form with their valid entries (except the password).
 Demo User
 As an unregistered and unauthorized user, I want an easy-to-find and clear button on both the sign-up and log-in pages to allow me to visit the site as a guest without signing up or logging in.
 
