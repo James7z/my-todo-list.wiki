@@ -4,15 +4,15 @@
 
 
 ## Backend Routes
-Users
 
+### Users
 `GET /api/users/`
 * Returns the information for all users
 
 `GET /api/users/:id`
 * Returns the information for one user
 
-Sessions
+### Sessions
 `GET /api/auth/`
 * Returns the information for the logged in user
 
@@ -25,7 +25,7 @@ Sessions
 `DELETE /api/auth/`
 * Logs out a user
 
-Tasks
+### Tasks
 `GET /api/tasks/`
 * Returns the information for all tasks
 
@@ -38,7 +38,7 @@ Tasks
 `DELETE /api/tasks/:id`
 * Deletes a task
 
-Comments
+### Comments
 `PUT /api/comments/:id`
 *Edits a comment
 
