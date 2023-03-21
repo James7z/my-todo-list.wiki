@@ -4,6 +4,6 @@ Click below to navigate:
 
 <ul> 
 <li>
-<a href="#feature-list" > Feature List </a>
+<a href="#Feature List" > Feature List </a>
 </li>
 </ul>
