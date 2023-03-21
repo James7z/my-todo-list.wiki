@@ -5,7 +5,7 @@ Totoist Clone User Stories
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
-### Acceptance Criteria
+Acceptance Criteria
 
 * A clearly laid out sign-up form with fields for email, username, and password.
 * Upon successful completion of the sign-up form, the user should be logged in and able to access the site's functionality.
@@ -70,8 +70,13 @@ Delete Task
 
 ## Projects
 
+Acceptance Criteria
+* A nav menu displaying the projects.
+* Each project should display the project name
+* As a logged-in user, I want to be able to view a specific project and it contains all the tasks under this project.
+
 Create Project
-* As a logged-in user, I want to be able to create project to organize my tasks.
+* As a logged-in user, I want to be able to create project by clicking an "+" button associate with the Projects in nav menu
 
 Update Project
 * As a logged-in user, I want to be able to edit my project by clicking an "Edit" button associated with the project.
