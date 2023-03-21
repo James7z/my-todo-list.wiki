@@ -9,48 +9,38 @@ Users
 `GET /api/users/`
 * Returns the information for all users
 
-GET /api/users/:id
+`GET /api/users/:id`
+* Returns the information for one user
 
-Returns the information for one user
 Sessions
-GET /api/auth/
+`GET /api/auth/`
+*Returns the information for the logged in user
 
-Returns the information for the logged in user
-POST /api/auth/signup
+`POST /api/auth/signup`
+*Signs a new user up
 
-Signs a new user up
-POST /api/auth/login
+`POST /api/auth/login`
+*Logs in a user
 
-Logs in a user
-DELETE /api/auth/
-
-Logs out a user
+`DELETE /api/auth/`
+*Logs out a user
 
 Tasks
-GET /api/tasks/
+`GET /api/tasks/`
+*Returns the information for all tasks
 
-Returns the information for all tasks
-POST /api/tasks/
+`POST /api/tasks/`
+*Creates a new task
 
-Creates a new task
-GET /api/tasks/:id
+`GET /api/tasks/:id`
+*Returns the information for one task
 
-Returns the information for one task
-DELETE /api/tasks/:id
-
-Deletes a task
+`DELETE /api/tasks/:id`
+*Deletes a task
 
 Comments
-PUT /api/comments/:id
+`PUT /api/comments/:id`
+*Edits a comment
 
-Edits a comment
-DELETE /api/comments/:id
-
-Deletes a comment
-Images
-POST /api/images/
-
-Creates a new image
-DELETE /api/images/:id
-
-Deletes an image
+`DELETE /api/comments/:id`
+*Deletes a comment
