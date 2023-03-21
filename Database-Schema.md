@@ -14,29 +14,29 @@ Users
 
 Sessions
 `GET /api/auth/`
-*Returns the information for the logged in user
+* Returns the information for the logged in user
 
 `POST /api/auth/signup`
-*Signs a new user up
+* Signs a new user up
 
 `POST /api/auth/login`
-*Logs in a user
+* Logs in a user
 
 `DELETE /api/auth/`
-*Logs out a user
+* Logs out a user
 
 Tasks
 `GET /api/tasks/`
-*Returns the information for all tasks
+* Returns the information for all tasks
 
 `POST /api/tasks/`
-*Creates a new task
+* Creates a new task
 
 `GET /api/tasks/:id`
-*Returns the information for one task
+* Returns the information for one task
 
 `DELETE /api/tasks/:id`
-*Deletes a task
+* Deletes a task
 
 Comments
 `PUT /api/comments/:id`
