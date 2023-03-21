@@ -29,6 +29,12 @@
 `GET /api/tasks/`
 * Returns the information for all tasks
 
+`PUT /api/tasks/:id`
+* Update the task
+
+`PUT /api/tasks/:id/check`
+* Check the task
+
 `POST /api/tasks/`
 * Creates a new task
 
@@ -40,7 +46,7 @@
 
 ### Comments
 `PUT /api/comments/:id`
-*Edits a comment
+* Edits a comment
 
 `DELETE /api/comments/:id`
-*Deletes a comment
+* Deletes a comment
