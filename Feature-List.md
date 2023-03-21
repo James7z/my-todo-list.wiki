@@ -15,14 +15,14 @@
 > * Logged in users can edit and delete their own tasks.
 > * Logged in users can check their own tasks as they has been done.
 
-4. Comments
-> * Logged in users can post comments on their tasks.
-> * Logged in users can edit and delete their own comments.
-
-5. Projects
+4. Projects
 > * Logged in users can create projects.
 > * Logged in users can edit and delete their own projects.
 > * Logged in users can move tasks to their own projects to help them organize tasks
+
+5. Comments
+> * Logged in users can post comments on their tasks.
+> * Logged in users can edit and delete their own comments.
 
 6. Labels
 > * Logged in users can create labels.
