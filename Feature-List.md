@@ -9,9 +9,11 @@
 
 2. Hosting and Deployment
 > * The app is hosted on Render.
-3. Posts
+
+3. Tasks
 > * Logged in users can create tasks.
 > * Logged in users can edit and delete their own tasks.
+> * Logged in users can check their own tasks as they has been done.
 
 4. Comments
 > * Logged in users can post comments on their tasks.
@@ -20,3 +22,17 @@
 5. Projects
 > * Logged in users can create projects.
 > * Logged in users can edit and delete their own projects.
+> * Logged in users can move tasks to their own projects to help them organize tasks
+
+6. Labels
+> * Logged in users can create labels.
+> * Logged in users can add labels to existing tasks.
+
+Future Features
+
+1. Searching
+> * Logged in users can search tasks by labels, keyword in task names, or comments.
+
+2. Filters
+> * Logged in users can add filters with filter query
+> * Logged in users can organize tasks by filters
