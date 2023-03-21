@@ -2,8 +2,8 @@ Welcome to the my-todo-list wiki!
 
 Click below to navigate:
 
-<ol> 
+<ul> 
 <li>
 <a href="#feature-list" > Feature List </a>
 </li>
-</ol>
+</ul>
