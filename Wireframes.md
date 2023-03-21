@@ -1,12 +1,12 @@
 #Wireframes
 
 ## Styling Choices
-Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
-Buttons
-Font Color: #32a852
-Background Color: #edf0ee
-Login/Sign Up Form
-Background Color: #fff
+> * Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
+> * Buttons
+> * Font Color: #32a852
+> * Background Color: #edf0ee
+> * Login/Sign Up Form
+> * Background Color: #fff
 
 ## Signup Page
 ![Login page](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/login.png)
