@@ -7,4 +7,6 @@ Click below to navigate:
 
 * [Database-Schema](https://github.com/James7z/my-todo-list/wiki/Database-Schema)
 
-[Wireframes](https://github.com/James7z/my-todo-list/wiki/Wireframes)
+* [User Stories](https://github.com/James7z/my-todo-list/wiki/User-Stories)
+
+* [Wireframes](https://github.com/James7z/my-todo-list/wiki/Wireframes)
