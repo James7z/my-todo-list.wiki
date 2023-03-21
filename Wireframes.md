@@ -26,3 +26,6 @@
 
 ## Create Project
 ![Create project](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/create%20project.png)
+
+## Edit and delete Task
+![Edit-delete-task](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/Modal%20Menu%20for%20update%20and%20delete%20task%20.png)
