@@ -10,13 +10,13 @@
 2. Hosting and Deployment
 > * The app is hosted on Render.
 3. Posts
-Logged in users can create tasks.
-Logged in users can edit and delete their own tasks.
+> * Logged in users can create tasks.
+> * Logged in users can edit and delete their own tasks.
 
 4. Comments
-Logged in users can post comments on their tasks.
-Logged in users can edit and delete their own comments.
+> * Logged in users can post comments on their tasks.
+> * Logged in users can edit and delete their own comments.
 
 5. Projects
-Logged in users can create projects.
-Logged in users can edit and delete their own projects.
+> * Logged in users can create projects.
+> * Logged in users can edit and delete their own projects.
