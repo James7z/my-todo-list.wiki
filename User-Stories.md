@@ -2,7 +2,7 @@ User Stories
 
 Totoist Clone User Stories
 
-Sign Up
+## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
 Acceptance Criteria
@@ -11,7 +11,7 @@ Acceptance Criteria
 * Upon successful completion of the sign-up form, the user should be logged in and able to access the site's functionality.
 * If the user enters invalid data on the sign-up form, the website should inform the user of the validations they failed to pass and repopulate the form with their valid entries (except the password).
 
-Log In
+## Log In
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 
 Acceptance Criteria
@@ -34,7 +34,7 @@ Acceptance Criteria
 * An easy-to-find log-out button on the navigation bar.
 * Clicking on the log-out button should log the user out and redirect them to the homepage.
 
-Tasks
+## Tasks
 Create Task
 * As a logged-in user, I want to be able to create a new task.
 
@@ -68,5 +68,16 @@ Acceptance Criteria
 Delete Task
 * As a logged-in user, I want to be able to delete my tasks by clicking a "Delete" button associated
 
+## Projects
+
 Create Project
 * As a logged-in user, I want to be able to create project to organize my tasks.
+
+Update Project
+* As a logged-in user, I want to be able to edit my project by clicking an "Edit" button associated with the project.
+
+Delete Project
+* As a logged-in user, I want to be able to delete my projects by clicking a "Delete" button associated with the project
+
+Assign a Task to a Project
+* As a logged-in user, I want to be able to assign my tasks to any project by clicking a "Move to project" button 
