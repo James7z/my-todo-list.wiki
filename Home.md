@@ -4,7 +4,7 @@ Click below to navigate:
 
 <ul> 
 <li>
-<a href="#Feature List" > Feature List </a>
 
+[Feature List](https://github.com/James7z/my-todo-list/wiki/Feature-List)
 </li>
 </ul>
