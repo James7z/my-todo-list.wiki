@@ -24,48 +24,49 @@ As an unregistered and unauthorized user, I want an easy-to-find and clear butto
 
 Acceptance Criteria
 
-A clearly labeled "Demo User" button on the sign-up and log-in pages.
-Clicking on the "Demo User" button should log the user in and grant them access as a normal user.
-Log Out
-As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
+* A clearly labeled "Demo User" button on the sign-up and log-in pages.
+* Clicking on the "Demo User" button should log the user in and grant them access as a normal user.
+* Log Out
+* As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
 
 Acceptance Criteria
 
-An easy-to-find log-out button on the navigation bar.
-Clicking on the log-out button should log the user out and redirect them to the homepage.
+* An easy-to-find log-out button on the navigation bar.
+* Clicking on the log-out button should log the user out and redirect them to the homepage.
 
 Tasks
 Create Task
-As a logged-in user, I want to be able to create a new task.
+* As a logged-in user, I want to be able to create a new task.
 
 Acceptance Criteria
 
-A clearly laid out "New Task" form with fields for the task title and content.
-Upon submitting the new task, the task should be added to the project to view.
-View Tasks
-As a logged-in user, I want to be able to view all the to-do tasks.
+* A clearly laid out "New Task" form with fields for the task title and content.
+* Upon submitting the new task, the task should be added to the project to view.
+* View Tasks
+* As a logged-in user, I want to be able to view all the to-do tasks.
 
 Acceptance Criteria
 
-A page displaying the to-do tasks.
-Each task should display the title, description, priority, and due date.
-As a logged-in user, I want to be able to view a specific task and its associated comments.
+* A page displaying the to-do tasks.
+* Each task should display the title, description, priority, and due date.
+* As a logged-in user, I want to be able to view a specific task and its associated comments.
 
 Each comment should display the  comment content, and a timestamp.
 
 Check Task
-As a logged-in user, I want to be able to check my task as it has been done.
+* As a logged-in user, I want to be able to check my task as it has been done.
 
 Update Task
-As a logged-in user, I want to be able to edit my tasks by clicking an "Edit" button associated with the task anywhere that task appears.
+* As a logged-in user, I want to be able to edit my tasks by clicking an "Edit" button associated with the task anywhere that task appears.
 
 Acceptance Criteria
 
-An "Edit" button associated with each task.
-Upon clicking the "Edit" button, the user should be taken to a modal where they can make permanent changes to the task.
-Upon submitting the edited task, the updated task should be added to the project to view.
+* An "Edit" button associated with each task.
+* Upon clicking the "Edit" button, the user should be taken to a modal where they can make permanent changes to the task.
+* Upon submitting the edited task, the updated task should be added to the project to view.
+
 Delete Task
-As a logged-in user, I want to be able to delete my tasks by clicking a "Delete" button associated
+* As a logged-in user, I want to be able to delete my tasks by clicking a "Delete" button associated
 
 Create Project
-As a logged-in user, I want to be able to create project to organize my tasks.
+* As a logged-in user, I want to be able to create project to organize my tasks.
