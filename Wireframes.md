@@ -8,9 +8,12 @@
 > * Login/Sign Up Form
 > * Background Color: #fff
 
-## Signup Page
-![Login page](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/login.png)
+## Sign-up Page
+![Sign-up-form](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/Signup-Form.png)
 
+
+## Login Page
+![Login-form](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/Login.png)
 
 ## Home Page
 ![Home page](https://github.com/James7z/my-todo-list/blob/main/my-todo-list-wireframe/HomePage.png)
