@@ -29,11 +29,13 @@
 `GET /api/tasks/`
 * Returns the information for all tasks
 
-`PUT /api/tasks/:id`
-* Update the task
-
 `PUT /api/tasks/:id/check`
 * Check the task
+
+`PUT /api/tasks/:id`
+* Update the information of task
+
+
 
 `POST /api/tasks/`
 * Creates a new task
