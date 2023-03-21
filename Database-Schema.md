@@ -5,9 +5,8 @@
 
 ## Backend Routes
 Users
-***
 
-GET /api/users/
+_GET /api/users/_
 * Returns the information for all users
 
 GET /api/users/:id
